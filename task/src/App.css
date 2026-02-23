@@ -1,0 +1,211 @@
+/* ===============================
+   GLOBAL
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 10px;
+}
+
+/* ===============================
+   APP CONTAINER
+================================ */
+
+.app-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 18px;
+
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.6),
+    inset 0 0 20px rgba(255,255,255,0.05);
+
+  text-align: center;
+}
+
+/* ===============================
+   INPUT GROUP
+================================ */
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: white;
+  font-size: 15px;
+}
+
+/* ===============================
+   BUTTON SYSTEM
+================================ */
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: 0.2s ease;
+  min-height: 44px;
+}
+
+/* ADD BUTTON */
+.primary-btn {
+  background: #38bdf8;
+  color: black;
+  padding: 12px 16px;
+}
+
+.primary-btn:hover {
+  background: #0ea5e9;
+}
+
+/* DELETE SINGLE */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  padding: 6px 12px;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* DELETE ALL */
+.delete-all {
+  background: #ef4444;
+  color: white;
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+}
+
+/* ===============================
+   TASK ITEM
+================================ */
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(51,65,85,0.7);
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 12px;
+  transition: 0.25s;
+  width: 100%;
+}
+
+.task-item:hover {
+  background: #475569;
+  transform: scale(1.02);
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* ===============================
+   FILTER BUTTONS
+================================ */
+
+.filter-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+  width: 100%;
+}
+
+.filter-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 10px;
+  background: #334155;
+  color: white;
+}
+
+.filter-btn.active {
+  background: #22c55e;
+  color: black;
+}
+
+/* ===============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 500px) {
+
+  body {
+    align-items: flex-start;
+  }
+
+  .app-container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .primary-btn,
+  .delete-all {
+    width: 100%;
+  }
+
+  .filter-group {
+    gap: 6px;
+  }
+
+  .filter-btn {
+    font-size: 14px;
+    padding: 9px;
+  }
+
+  .task-item {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .delete-btn {
+    padding: 6px 10px;
+  }
+}
